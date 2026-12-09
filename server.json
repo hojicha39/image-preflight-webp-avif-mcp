@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hojicha39/image-preflight-webp-avif-mcp",
+  "title": "Image Safe-Zone, DPI Pre-Flight QC & WebP/AVIF Optimizer MCP",
+  "description": "Sharp/libvips image pre-flight QC (DPI, safe-zones, sharpness) and WebP/AVIF/JPEG optimizer.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/hojicha39/image-preflight-webp-avif-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://hojicha39.github.io/image-preflight-webp-avif-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/image-preflight"
+    }
+  ]
+}
