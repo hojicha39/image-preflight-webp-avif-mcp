@@ -1,5 +1,7 @@
 # Image & Ad Creative Safe-Zone, DPI Pre-Flight QC & WebP/AVIF Optimizer MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hojicha39-image-preflight-webp-avif-mcp-b9d4c42e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hojicha39-image-preflight-webp-avif-mcp-b9d4c42e)
+
 Deterministic hosted MCP server powered by `sharp` (`libvips`) for image & ad creative pre-flight QC (Adobe Stock 4K, Shutterstock 4MP, Amazon 2000px, Instagram/TikTok Reels Safe-Zone, YouTube Thumbnail, 300 DPI Print, Core Web Vitals), WebP/AVIF/JPEG compression with byte-savings metrics, and annotated safe-zone preview overlays.
 
 - **Hosted Streamable HTTP MCP (tokenless `initialize` & `tools/list`):** `https://alpery-mcp-gateway.hojicha39.workers.dev/mcp/image-preflight`
